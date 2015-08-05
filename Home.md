@@ -1,7 +1,7 @@
 Welcome to the Laravel Translator wiki! 
 
 
-Please see the following to get you started:
+To get you started, please visit:
 
 - [Migrations](migrations)
 - [Models](models)
