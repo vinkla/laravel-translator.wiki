@@ -1,4 +1,4 @@
-Welcome to the Laravel Translator wiki! This wiki will guide you through all the things you need to successfully integrate this package within your Laravel or Lumen application. Let's begin!
+Welcome to the Laravel Translator wiki! This wiki will guide you through all the things you need to successfully integrate this package within your Laravel application. Let's begin!
 
 
 #### Getting Started
