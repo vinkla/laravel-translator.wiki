@@ -3,8 +3,8 @@ Welcome to the Laravel Translator wiki! Let's begin!
 
 #### Getting Started
 
-- [Installation](installation)
-- [Configuration](configuration)
-- [Migrations](migrations)
-- [Models](models)
-- [Seeding](seeding)
+1. [Installation](installation)
+2. [Configuration](configuration)
+3. [Migrations](migrations)
+4. [Models](models)
+5. [Seeding](seeding)
