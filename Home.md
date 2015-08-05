@@ -1,7 +1,7 @@
-Welcome to the Laravel Translator wiki! 
+Welcome to the Laravel Translator wiki! Let's begin!
 
 
-To get you started, please visit:
+### Getting Started
 
 - [Installation](installation)
 - [Configuration](configuration)
