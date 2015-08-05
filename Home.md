@@ -8,3 +8,4 @@ Welcome to the Laravel Translator wiki! Let's begin!
 3. [Migrations](migrations)
 4. [Models](models)
 5. [Seeding](seeding)
+6. [Templating](templating)
