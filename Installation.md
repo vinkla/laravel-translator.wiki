@@ -1,5 +1,3 @@
-# Installation
-
 Require this package, with [Composer](https://getcomposer.org/), in the root directory of your project.
 
 ```bash
