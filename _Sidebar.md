@@ -1,7 +1,9 @@
-**Getting Started**<br>
-1. [Installation](installation)
-2. [Configuration](configuration)
-3. [Migrations](migrations)
-4. [Models](models)
-5. [Seeding](seeding)
-6. [Templating](templating)
+**Getting Started**
+<ol>
+    <li><a href="installation">Installation</a></li>
+    <li><a href="configuration">Configuration</a></li>
+    <li><a href="migrations">Migrations</a></li>
+    <li><a href="models">Models</a></li>
+    <li><a href="seeding">Seeding</a></li>
+    <li><a href="templating">Templating</a></li>
+</ol>
