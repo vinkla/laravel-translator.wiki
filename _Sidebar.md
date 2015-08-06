@@ -1,5 +1,5 @@
 ## Getting Started
-1. [Installation](installation)
+**1. [Installation](installation)**
 2. [Configuration](configuration)
 3. [Migrations](migrations)
 4. [Models](models)
