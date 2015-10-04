@@ -7,7 +7,7 @@ composer require vinkla/translator
 Add the service provider to `config/app.php` in the providers array.
 
 ```bash
-'Vinkla\Translator\TranslatorServiceProvider'
+Vinkla\Translator\TranslatorServiceProvider::class
 ```
 
 Please continue to the [configuration page](configuration).
